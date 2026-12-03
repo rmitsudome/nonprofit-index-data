@@ -81,26 +81,26 @@
       }
     ]
   },
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "currentIndex": {
     "daily": {
-      "score": 31.6471,
+      "score": 31.6447,
       "tier": "Weak",
       "percentile": 2.33
     },
     "weekly": {
-      "score": 30.4004,
+      "score": 30.7115,
       "tier": "Weak"
     },
     "monthly": {
-      "score": 29.9787,
+      "score": 30.5341,
       "tier": "Weak"
     },
     "tierNumber": 2
   },
   "deltas": {
-    "weeklyDelta": "0.79%",
-    "monthlyDelta": "8.72%"
+    "weeklyDelta": "1.82%",
+    "monthlyDelta": "10.73%"
   },
   "history": [
     {
@@ -30150,6 +30150,62 @@
       "source": "Meta Ads Library - donate",
       "jobCount": 41000,
       "weightedValue": 11.743131109867647
+    },
+    {
+      "timestamp": "2026-12-03 14:01:48",
+      "date": "2026-12-03",
+      "location": "United States",
+      "source": "Idealist.org",
+      "jobCount": 2040,
+      "weightedValue": 9.19451469222031
+    },
+    {
+      "timestamp": "2026-12-03 14:01:48",
+      "date": "2026-12-03",
+      "location": "United States",
+      "source": "LinkedIn",
+      "jobCount": 11000,
+      "weightedValue": 3.28985505490451
+    },
+    {
+      "timestamp": "2026-12-03 14:01:48",
+      "date": "2026-12-03",
+      "location": "United States",
+      "source": "Glassdoor",
+      "jobCount": 115191,
+      "weightedValue": 3.1661183854017714
+    },
+    {
+      "timestamp": "2026-12-03 14:01:48",
+      "date": "2026-12-03",
+      "location": "United States",
+      "source": "VolunteerMatch",
+      "jobCount": 94642,
+      "weightedValue": 0.0
+    },
+    {
+      "timestamp": "2026-12-03 14:01:48",
+      "date": "2026-12-03",
+      "location": "United States",
+      "source": "Meta Ads Library - nonprofit",
+      "jobCount": 15000,
+      "weightedValue": 0.7554709950349122
+    },
+    {
+      "timestamp": "2026-12-03 14:01:48",
+      "date": "2026-12-03",
+      "location": "United States",
+      "source": "Meta Ads Library - charity",
+      "jobCount": 50000,
+      "weightedValue": 3.495617150469523
+    },
+    {
+      "timestamp": "2026-12-03 14:01:48",
+      "date": "2026-12-03",
+      "location": "United States",
+      "source": "Meta Ads Library - donate",
+      "jobCount": 41000,
+      "weightedValue": 11.743131109867647
     }
   ],
   "scoreSummaries": [
@@ -35322,7 +35378,7 @@
     {
       "date": "2026-11-30",
       "dailyScore": 31.2436,
-      "weeklyScore": 30.4004,
+      "weeklyScore": 30.7115,
       "monthlyScore": 27.5749,
       "tier": "At Risk",
       "tierNumber": 2,
@@ -35331,8 +35387,8 @@
     {
       "date": "2026-12-01",
       "dailyScore": 28.3104,
-      "weeklyScore": 30.4004,
-      "monthlyScore": 29.9787,
+      "weeklyScore": 30.7115,
+      "monthlyScore": 30.5341,
       "tier": "Crisis",
       "tierNumber": 1,
       "percentile": 1.0
@@ -35340,8 +35396,17 @@
     {
       "date": "2026-12-02",
       "dailyScore": 31.6471,
-      "weeklyScore": 30.4004,
-      "monthlyScore": 29.9787,
+      "weeklyScore": 30.7115,
+      "monthlyScore": 30.5341,
+      "tier": "Weak",
+      "tierNumber": 2,
+      "percentile": 2.33
+    },
+    {
+      "date": "2026-12-03",
+      "dailyScore": 31.6447,
+      "weeklyScore": 30.7115,
+      "monthlyScore": 30.5341,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -35350,8 +35415,8 @@
   "sourceBreakdown": [
     {
       "source": "Idealist.org",
-      "count": 2044,
-      "weightedValue": 9.196876787933274
+      "count": 2040,
+      "weightedValue": 9.19451469222031
     },
     {
       "source": "LinkedIn",
