@@ -81,26 +81,26 @@
       }
     ]
   },
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "currentIndex": {
     "daily": {
-      "score": 31.6151,
+      "score": 31.648,
       "tier": "Weak",
       "percentile": 2.33
     },
     "weekly": {
-      "score": 31.6151,
+      "score": 31.6315,
       "tier": "Weak"
     },
     "monthly": {
-      "score": 31.3051,
+      "score": 31.3207,
       "tier": "Weak"
     },
     "tierNumber": 2
   },
   "deltas": {
-    "weeklyDelta": "-0.05%",
-    "monthlyDelta": "13.53%"
+    "weeklyDelta": "0.00%",
+    "monthlyDelta": "13.58%"
   },
   "history": [
     {
@@ -31214,6 +31214,62 @@
       "source": "Meta Ads Library - donate",
       "jobCount": 44000,
       "weightedValue": 11.821205148188293
+    },
+    {
+      "timestamp": "2026-12-22 14:00:21",
+      "date": "2026-12-22",
+      "location": "United States",
+      "source": "Idealist.org",
+      "jobCount": 1986,
+      "weightedValue": 9.162165306264214
+    },
+    {
+      "timestamp": "2026-12-22 14:00:21",
+      "date": "2026-12-22",
+      "location": "United States",
+      "source": "LinkedIn",
+      "jobCount": 11000,
+      "weightedValue": 3.28985505490451
+    },
+    {
+      "timestamp": "2026-12-22 14:00:21",
+      "date": "2026-12-22",
+      "location": "United States",
+      "source": "Glassdoor",
+      "jobCount": 113944,
+      "weightedValue": 3.1631614325545785
+    },
+    {
+      "timestamp": "2026-12-22 14:00:21",
+      "date": "2026-12-22",
+      "location": "United States",
+      "source": "VolunteerMatch",
+      "jobCount": 96344,
+      "weightedValue": 0.0
+    },
+    {
+      "timestamp": "2026-12-22 14:00:21",
+      "date": "2026-12-22",
+      "location": "United States",
+      "source": "Meta Ads Library - nonprofit",
+      "jobCount": 14000,
+      "weightedValue": 0.7500509441797573
+    },
+    {
+      "timestamp": "2026-12-22 14:00:21",
+      "date": "2026-12-22",
+      "location": "United States",
+      "source": "Meta Ads Library - charity",
+      "jobCount": 45000,
+      "weightedValue": 3.4615784144443653
+    },
+    {
+      "timestamp": "2026-12-22 14:00:21",
+      "date": "2026-12-22",
+      "location": "United States",
+      "source": "Meta Ads Library - donate",
+      "jobCount": 44000,
+      "weightedValue": 11.821205148188293
     }
   ],
   "scoreSummaries": [
@@ -36396,7 +36452,7 @@
       "date": "2026-12-01",
       "dailyScore": 28.3104,
       "weeklyScore": 31.0999,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Crisis",
       "tierNumber": 1,
       "percentile": 1.0
@@ -36405,7 +36461,7 @@
       "date": "2026-12-02",
       "dailyScore": 31.6471,
       "weeklyScore": 31.0999,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36414,7 +36470,7 @@
       "date": "2026-12-03",
       "dailyScore": 31.6447,
       "weeklyScore": 31.0999,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36423,7 +36479,7 @@
       "date": "2026-12-04",
       "dailyScore": 31.6411,
       "weeklyScore": 31.0999,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36432,7 +36488,7 @@
       "date": "2026-12-05",
       "dailyScore": 31.6569,
       "weeklyScore": 31.0999,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36441,7 +36497,7 @@
       "date": "2026-12-06",
       "dailyScore": 31.5553,
       "weeklyScore": 31.0999,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36450,7 +36506,7 @@
       "date": "2026-12-07",
       "dailyScore": 31.4857,
       "weeklyScore": 31.1322,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36459,7 +36515,7 @@
       "date": "2026-12-08",
       "dailyScore": 31.5572,
       "weeklyScore": 31.1322,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36468,7 +36524,7 @@
       "date": "2026-12-09",
       "dailyScore": 31.5956,
       "weeklyScore": 31.1322,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36477,7 +36533,7 @@
       "date": "2026-12-10",
       "dailyScore": 31.612,
       "weeklyScore": 31.1322,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36486,7 +36542,7 @@
       "date": "2026-12-11",
       "dailyScore": 31.6225,
       "weeklyScore": 31.1322,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36495,7 +36551,7 @@
       "date": "2026-12-12",
       "dailyScore": 28.4852,
       "weeklyScore": 31.1322,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Crisis",
       "tierNumber": 1,
       "percentile": 1.0
@@ -36504,7 +36560,7 @@
       "date": "2026-12-13",
       "dailyScore": 31.5675,
       "weeklyScore": 31.1322,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36513,7 +36569,7 @@
       "date": "2026-12-14",
       "dailyScore": 31.4766,
       "weeklyScore": 31.6301,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36522,7 +36578,7 @@
       "date": "2026-12-15",
       "dailyScore": 31.5131,
       "weeklyScore": 31.6301,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36531,7 +36587,7 @@
       "date": "2026-12-16",
       "dailyScore": 31.5895,
       "weeklyScore": 31.6301,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36540,7 +36596,7 @@
       "date": "2026-12-17",
       "dailyScore": 31.6386,
       "weeklyScore": 31.6301,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36549,7 +36605,7 @@
       "date": "2026-12-18",
       "dailyScore": 31.7419,
       "weeklyScore": 31.6301,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36558,7 +36614,7 @@
       "date": "2026-12-19",
       "dailyScore": 31.7739,
       "weeklyScore": 31.6301,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Caution",
       "tierNumber": 2,
       "percentile": 2.66
@@ -36567,7 +36623,7 @@
       "date": "2026-12-20",
       "dailyScore": 31.6773,
       "weeklyScore": 31.6301,
-      "monthlyScore": 31.3051,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36575,8 +36631,17 @@
     {
       "date": "2026-12-21",
       "dailyScore": 31.6151,
-      "weeklyScore": 31.6151,
-      "monthlyScore": 31.3051,
+      "weeklyScore": 31.6315,
+      "monthlyScore": 31.3207,
+      "tier": "Weak",
+      "tierNumber": 2,
+      "percentile": 2.33
+    },
+    {
+      "date": "2026-12-22",
+      "dailyScore": 31.648,
+      "weeklyScore": 31.6315,
+      "monthlyScore": 31.3207,
       "tier": "Weak",
       "tierNumber": 2,
       "percentile": 2.33
@@ -36585,8 +36650,8 @@
   "sourceBreakdown": [
     {
       "source": "Idealist.org",
-      "count": 1898,
-      "weightedValue": 9.107515345632375
+      "count": 1986,
+      "weightedValue": 9.162165306264214
     },
     {
       "source": "LinkedIn",
@@ -36600,13 +36665,13 @@
     },
     {
       "source": "Meta Ads Library - nonprofit",
-      "count": 13000,
-      "weightedValue": 0.7442290829913067
+      "count": 14000,
+      "weightedValue": 0.7500509441797573
     },
     {
       "source": "Meta Ads Library - charity",
-      "count": 49000,
-      "weightedValue": 3.489090272465299
+      "count": 45000,
+      "weightedValue": 3.4615784144443653
     },
     {
       "source": "Meta Ads Library - donate",
